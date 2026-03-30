@@ -52,6 +52,6 @@ python main.py --video video2.mp4 --conf 0.6 --output output.mp4
 - Система отслеживает эти переходы в реальном времени и записывает временные метки каждого события.
 
 # Результат
-- файл с видео https://drive.google.com/drive/folders/1w51OQNcEc3RZHaOtHfWkOP5fiJS6Rfzi?usp=sharing
+- файл с видео https://drive.google.com/file/d/1DkbrTDpAQGzgn1EfBuMm3n3l-chOhMyE/view?usp=sharing
 - файл report.txt
 - файл events.csv
